@@ -5,6 +5,7 @@ import AuthPage from './pages/AuthPage'
 import Dashboard from './pages/Dashboard'
 import GroupPage from './pages/GroupPage'
 import InvitePage from './pages/InvitePage'
+import ResetPasswordPage from './pages/ResetPasswordPage'
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
             <ProtectedRoute><GroupPage /></ProtectedRoute>
           } />
           <Route path="/invite/:token" element={<InvitePage />} />
+          <Route path="/reset-password" element={<ResetPasswordPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </AuthProvider>
