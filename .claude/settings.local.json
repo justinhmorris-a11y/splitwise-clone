@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(where git:*)"
+      "Bash(where git:*)",
+      "mcp__44d2ae13-b5a6-4776-94a5-5544acf0c1bd__search_files"
     ]
   }
 }
